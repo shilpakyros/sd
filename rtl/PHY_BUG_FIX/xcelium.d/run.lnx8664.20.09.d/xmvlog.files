@@ -1,0 +1,32 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/pkg.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/usb_clk_div.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/bit_enable.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/piso.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/bit_stuffer.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/nrzi_encoder.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/tx_data_line_state_converter.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/eop.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/tx_phy_mux.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/phy_tx_top.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/line_state_detector.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/bus_reset.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/rx_ctrl_1.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/sync_eop_detector.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/nrzi_decoder.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/bit_unstuffer.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/sipo.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/usb_elbuffer.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/err.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/hs.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/ls_fs_top.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/over.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/phase_acc.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/sync_deglitch.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/top_ls_fs_hs.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/phy_rx_top.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/phy_top.sv
+/home/train16/Desktop/SANTOSH_WORK/PHY_BUG_FIX/tb.sv

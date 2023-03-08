@@ -1,0 +1,215 @@
+
+#
+# Preferences
+#
+preferences set plugin-enable-svdatabrowser-new 1
+preferences set plugin-enable-groupscope 0
+preferences set plugin-enable-interleaveandcompare 0
+preferences set plugin-enable-waveformfrequencyplot 0
+
+#
+# Databases
+#
+database require wave -search {
+	./wave.shm/wave.trn
+	/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/sim/wave.shm/wave.trn
+}
+
+#
+# Mnemonic Maps
+#
+mmap new  -reuse -name {Boolean as Logic} -radix %b -contents {{%c=FALSE -edgepriority 1 -shape low}
+{%c=TRUE -edgepriority 1 -shape high}}
+mmap new  -reuse -name {Example Map} -radix %x -contents {{%b=11???? -bgcolor orange -label REG:%x -linecolor yellow -shape bus}
+{%x=1F -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=2C -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=* -label %x -linecolor gray -shape bus}}
+
+#
+# Time Ranges
+#
+timerange new -name {126,131.590078ns : 138,664.264024ns} -start 126131.590078ns -end 35625240566ns
+
+#
+# Waveform windows
+#
+if {[catch {window new WaveWindow -name "Waveform 1" -geometry 1920x957+0+31}] != ""} {
+    window geometry "Waveform 1" 1920x957+0+31
+}
+window target "Waveform 1" on
+waveform using {Waveform 1}
+waveform sidebar select designbrowser
+waveform set \
+    -primarycursor TimeA \
+    -signalnames name \
+    -signalwidth 175 \
+    -units ns \
+    -valuewidth 120
+waveform baseline set -time 0
+
+set id [waveform add -signals  {
+	wave::top_tb.dut.analog_d_plus
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.analog_d_minus
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.dp_sync
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.dm_sync
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.u_edge_detect.edge_detect
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.u_phase_counter.phase_valid
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.u_oversampling.phase_valid
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.d_plus
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.d_minus
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_cdr.recovered_clk
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.RxError
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.RxActive
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.rx_align_err
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.rx_bus_reset
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.sop_det
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.eop_det
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.sym_bit
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.sym_valid
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.dec_sop
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.dec_eop
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.unst_sop
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.unst_eop
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.nrzi_dec_out
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.dec_valid
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.unst_bit
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.unst_valid
+	} ]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_rx.sipo_data[7:0]}
+	} ]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_rx.DataOut[7:0]}
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.RxValid
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.rx_sync_err
+	} ]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.u_phase_counter.phase_count[8:0]}
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.rx_stuff_err
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.rx_eb_overflow
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.u_phase_counter.phase_count[8:0]}
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_cdr.u_cdr_fs_ls.u_oversampling.sample_enable
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.nrzi_dec_out
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.unst_bit
+	} ]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_rx.sipo_data[7:0]}
+	} ]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_rx.DataOut[7:0]}
+	} ]
+set id [waveform add -cdivider divider]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.clk
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.fin
+	} ]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_rx.u_ctrl.speed[1:0]}
+	} ]
+set id [waveform add -signals  {
+	{wave::top_tb.dut.dut_rx.u_ctrl.sipo_bit_count[2:0]}
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.u_ctrl.fin_abort
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.rx_align_err
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.sop_det
+	} ]
+set id [waveform add -signals  {
+	wave::top_tb.dut.dut_rx.eop_det
+	} ]
+
+waveform xview limits 17107313.443811ns 17107858.567567ns
+waveform set -signalfilter rx
+
+#
+# Waveform Window Links
+#
+
+#
+# Console windows
+#
+console set -windowname Console
+window geometry Console 600x250+0+0
+
+#
+# Layout selection
+#

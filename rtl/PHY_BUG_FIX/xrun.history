@@ -1,0 +1,8 @@
+s1(03Dec2026:01:22:39):  irun -access +rwc -f file.f tb_top.sv 
+s2(03Dec2026:01:23:17):  irun -access +rwc -f file.f tb.sv 
+s3(03Dec2026:01:24:07):  irun -access +rwc -f file.f tb.sv 
+s4(03Dec2026:01:25:54):  irun -access +rwc -f file.f tb.sv 
+s5(03Dec2026:01:27:53):  irun -access +rwc -f file.f tb.sv 
+s6(04Dec2026:02:38:24):  irun -access +rwc -f file.f tb.sv 
+s7(05Mar2023:16:54:48):  irun -access +rwc -f file.f tb.sv 
+s8(08Mar2023:10:53:30):  irun -access +rwc -f file.f tb.sv 

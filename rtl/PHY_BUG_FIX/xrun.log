@@ -1,0 +1,221 @@
+xrun(64): 20.09-s009: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s009: Started on Mar 08, 2023 at 10:53:29 IST
+irun
+	-access +rwc
+	-f file.f
+		pkg.sv
+		usb_clk_div.sv
+		bit_enable.sv
+		piso.sv
+		bit_stuffer.sv
+		nrzi_encoder.sv
+		tx_data_line_state_converter.sv
+		eop.sv
+		tx_phy_mux.sv
+		phy_tx_top.sv
+		line_state_detector.sv
+		bus_reset.sv
+		rx_ctrl_1.sv
+		sync_eop_detector.sv
+		nrzi_decoder.sv
+		bit_unstuffer.sv
+		sipo.sv
+		usb_elbuffer.sv
+		err.sv
+		hs.sv
+		ls_fs_top.sv
+		over.sv
+		phase_acc.sv
+		sync_deglitch.sv
+		top_ls_fs_hs.sv
+		phy_rx_top.sv
+		phy_top.sv
+	tb.sv
+xrun: *W,NCEXDEP: Executable (irun) is deprecated. Use (xrun) instead.
+file: usb_clk_div.sv
+	module worklib.usb_sie_clk_gen:sv
+		errors: 0, warnings: 0
+file: bit_enable.sv
+	module worklib.usb_speed_tick:sv
+		errors: 0, warnings: 0
+file: piso.sv
+	module worklib.usb_piso:sv
+		errors: 0, warnings: 0
+file: bit_stuffer.sv
+	module worklib.usb2_bit_stuffer:sv
+		errors: 0, warnings: 0
+file: nrzi_encoder.sv
+	module worklib.usb_nrzi_encoder:sv
+		errors: 0, warnings: 0
+file: tx_data_line_state_converter.sv
+	module worklib.tx_line_state_converter:sv
+		errors: 0, warnings: 0
+file: eop.sv
+	module worklib.usb_eop_gen:sv
+		errors: 0, warnings: 0
+file: tx_phy_mux.sv
+	module worklib.usb_tx_line_mux:sv
+		errors: 0, warnings: 0
+file: phy_tx_top.sv
+	module worklib.phy_tx_top:sv
+		errors: 0, warnings: 0
+file: line_state_detector.sv
+	module worklib.usb2_rx_line_state_detector:sv
+		errors: 0, warnings: 0
+file: bus_reset.sv
+	module worklib.usb2_rx_reset_detect:sv
+		errors: 0, warnings: 0
+file: rx_ctrl_1.sv
+	module worklib.usb2_rx_ctrl:sv
+		errors: 0, warnings: 0
+file: sync_eop_detector.sv
+	module worklib.usb2_rx_sync_eop_detector:sv
+		errors: 0, warnings: 0
+file: nrzi_decoder.sv
+	module worklib.usb2_nrzi_decoder:sv
+		errors: 0, warnings: 0
+file: bit_unstuffer.sv
+	module worklib.usb2_bit_unstuffer:sv
+		errors: 0, warnings: 0
+file: sipo.sv
+	module worklib.usb_sipo:sv
+		errors: 0, warnings: 0
+file: usb_elbuffer.sv
+	module worklib.usb_rx_elastic_buffer:sv
+		errors: 0, warnings: 0
+file: err.sv
+	module worklib.usb_fs_ls_edge_detect:sv
+		errors: 0, warnings: 0
+file: hs.sv
+	module worklib.usb_hs_cdr:sv
+		errors: 0, warnings: 0
+file: ls_fs_top.sv
+	module worklib.usb_fs_ls_cdr_core:sv
+		errors: 0, warnings: 0
+file: over.sv
+	module worklib.usb_fs_ls_oversampling:sv
+		errors: 0, warnings: 0
+file: phase_acc.sv
+	module worklib.usb_fs_ls_phase_counter:sv
+		errors: 0, warnings: 0
+file: sync_deglitch.sv
+	module worklib.usb_fs_ls_sync_deglitch:sv
+		errors: 0, warnings: 0
+file: top_ls_fs_hs.sv
+	module worklib.usb_cdr_top:sv
+		errors: 0, warnings: 0
+file: phy_rx_top.sv
+	module worklib.phy_rx_top:sv
+		errors: 0, warnings: 0
+file: phy_top.sv
+	module worklib.phy_top:sv
+		errors: 0, warnings: 0
+file: tb.sv
+	module worklib.tb_phy_tx_nofifo:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		usb_phy_pkg
+		$unit_0x019eec3d
+		tb_phy_tx_nofifo
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.usb_hs_cdr:sv <0x4f35b324>
+			streams:  11, words:  3408
+		worklib.usb_fs_ls_oversampling:sv <0x5475a226>
+			streams:   1, words:   267
+		worklib.usb_fs_ls_phase_counter:sv <0x15df1c20>
+			streams:   3, words:  1274
+		worklib.usb_fs_ls_edge_detect:sv <0x6803b201>
+			streams:   3, words:   708
+		worklib.usb_fs_ls_sync_deglitch:sv <0x0c3d37fe>
+			streams:   5, words:  1427
+		worklib.usb_fs_ls_cdr_core:sv <0x6da50547>
+			streams:  31, words:  9166
+		worklib.usb_cdr_top:sv <0x079a5b61>
+			streams:  12, words:  4980
+		worklib.usb_rx_elastic_buffer:sv <0x6b1ec82f>
+			streams:  40, words: 19258
+		worklib.usb_sipo:sv <0x495450dc>
+			streams:   8, words:  2755
+		worklib.usb2_bit_unstuffer:sv <0x5e896b8f>
+			streams:   7, words:  2820
+		worklib.usb2_nrzi_decoder:sv <0x02993c87>
+			streams:   6, words:  1930
+		worklib.usb2_rx_ctrl:sv <0x4d4fc54f>
+			streams:  46, words: 21947
+		worklib.usb2_rx_sync_eop_detector:sv <0x6e769868>
+			streams:  17, words: 11373
+		worklib.usb2_rx_reset_detect:sv <0x456f427b>
+			streams:   4, words:  1227
+		worklib.usb2_rx_line_state_detector:sv <0x2d5fb853>
+			streams:   1, words:  1673
+		worklib.phy_rx_top:sv <0x1db6a81d>
+			streams:  84, words: 21687
+		worklib.usb_tx_line_mux:sv <0x530c56b4>
+			streams:   1, words:   985
+		worklib.usb_eop_gen:sv <0x27e418d5>
+			streams:   9, words:  5337
+		worklib.tx_line_state_converter:sv <0x40a7cae5>
+			streams:   3, words:   790
+		worklib.usb_nrzi_encoder:sv <0x1e7cd1af>
+			streams:   6, words:  2073
+		worklib.usb2_bit_stuffer:sv <0x00cd9f09>
+			streams:  11, words:  3589
+		worklib.usb_piso:sv <0x0d48fb76>
+			streams:  19, words: 11211
+		worklib.usb_speed_tick:sv <0x5996b403>
+			streams:   5, words:  1486
+		worklib.phy_tx_top:sv <0x0b0fc8f9>
+			streams:  49, words: 14029
+		worklib.phy_top:sv <0x7edc6aa5>
+			streams:  27, words:  9139
+		worklib.usb_sie_clk_gen:sv <0x6bd18d1e>
+			streams:   5, words:  1492
+		worklib.tb_phy_tx_nofifo:sv <0x57da85c3>
+			streams:  45, words: 52201
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		               Instances  Unique
+		Modules:              27      27
+		Verilog packages:      1       1
+		Registers:           434     438
+		Scalar wires:        370       -
+		Vectored wires:       58       -
+		Always blocks:        42      43
+		Initial blocks:        8       8
+		Cont. assignments:    83      85
+		Pseudo assignments:  204     204
+		Compilation units:     1       1
+	Writing initial simulation snapshot: worklib.tb_phy_tx_nofifo:sv
+Loading snapshot worklib.tb_phy_tx_nofifo:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /tools/eda/cadence/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+[149] ---- speed = FS ----
+[3721] FS packet of 4 bytes decoded, 43 symbols (40 data)          
+[7081] FS packet of 3 bytes decoded, 39 symbols (36 data)          
+[10121] FS packet of 3 bytes decoded, 35 symbols (32 data)          
+[13961] FS packet of 4 bytes decoded, 46 symbols (43 data)          
+[15641] FS packet of 1 bytes decoded, 19 symbols (16 data)          
+[15811] ---- speed = LS ----
+[39481] LS packet of 3 bytes decoded, 35 symbols (32 data)          
+[59321] LS packet of 2 bytes decoded, 29 symbols (26 data)          
+[72761] LS packet of 1 bytes decoded, 19 symbols (16 data)          
+[72931] ---- speed = HS ----
+[73125] HS packet of 6 bytes decoded, 89 symbols (81 data)          
+[73413] HS packet of 3 bytes decoded, 97 symbols (57 data) (SOF EOP)
+[73661] HS packet of 4 bytes decoded, 77 symbols (69 data)          
+[73761] HS packet of 1 bytes decoded, 48 symbols (40 data)          
+[74177] HS packet of 14 bytes decoded, 159 symbols (151 data)          
+[74347] ---- speed = FS ----
+[77301] FS packet of 3 bytes decoded, 35 symbols (32 data)          
+
+*** TEST PASSED (14 packets) ***
+Simulation complete via $finish(1) at time 77381 NS + 0
+./tb.sv:277         $finish;
+xcelium> exit
+TOOL:	xrun(64)	20.09-s009: Exiting on Mar 08, 2023 at 10:53:36 IST  (total: 00:00:07)

@@ -1,0 +1,1 @@
+s1(08Mar2023:19:08:23):  xrun -64bit -uvm -sv -timescale 1ps/1fs -f files.f -top top_tb +UVM_TESTNAME=usb_phy_cdr_random_timing_test +USB_SPEED=1 +PACKETS=500 -svseed 11 -access +rwc -l usb_phy_cdr_random_timing_test_speed1_seed11.log 

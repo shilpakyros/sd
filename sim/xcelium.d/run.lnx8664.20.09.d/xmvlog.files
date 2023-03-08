@@ -1,0 +1,36 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/pkg.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/usb_clk_div.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/bit_enable.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/piso.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/bit_stuffer.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/nrzi_encoder.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/tx_data_line_state_converter.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/eop.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/tx_phy_mux.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/phy_tx_top.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/line_state_detector.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/bus_reset.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/rx_ctrl.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/sync_eop_detector.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/nrzi_decoder.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/bit_unstuffer.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/sipo.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/usb_elbuffer.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/err.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/hs.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/ls_fs_top.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/over.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/phase_acc.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/sync_deglitch.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/top_ls_fs_hs.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/phy_rx_top.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/rtl/phy_top.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/env/usb_if.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/env/usb_tb_pkg.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/env/usb_assertions.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/env/eb_reference_checker.sv
+/home/train59/Desktop/Shilpa_usb/uvm_sim/4dec/USB_PHY_Xcelium_scoreboard_update/env/top_tb.sv
